@@ -5,7 +5,6 @@
 **Implementation status:** the simulator, MQTT processor, Redis state, aggregate batching, metrics APIs, and simulation control APIs are implemented. Runtime throughput verification remains pending because Docker is not available on the current machine.
 
 ## Goal
-
 Connect the virtual sensor simulator to the backend through MQTT, maintain fast-changing state in Redis, and persist only batched historical aggregates in PostgreSQL. By the end of the day, the system should process real telemetry end to end without writing every message directly to the database.
 
 ## Tasks
