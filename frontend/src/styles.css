@@ -18,3 +18,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid #79f4be; outline-
 .icon-button:focus-visible, .user-chip:focus-visible, .secondary-button:focus-visible, .danger-button:focus-visible, .primary-button:focus-visible { position: relative; z-index: 1; }
 @media (pointer: coarse) { .icon-button { min-width: 44px; min-height: 44px; }.secondary-button, .danger-button { min-height: 36px; } }
 @supports (content-visibility: auto) { .table-panel { content-visibility: auto; contain-intrinsic-size: auto 520px; } }
+.metric-grid::before { content: 'OPERATIONS SNAPSHOT'; grid-column: 1 / -1; color: #79f4be; font-size: .64rem; font-weight: 800; letter-spacing: .18em; padding: 2px 0 0; }
+.metric-grid::after { content: 'Live visibility for a simulated distribution network'; grid-column: 1 / -1; color: #789396; font-size: .76rem; margin-top: -10px; }
+.topbar-subtitle { display: block; margin-top: 7px; color: #789396; font-size: .74rem; }
+.nav-icon { display: inline-grid; place-items: center; font-size: 1rem; }
