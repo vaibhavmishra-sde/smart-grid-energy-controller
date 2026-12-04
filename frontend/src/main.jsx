@@ -5,11 +5,11 @@ import './styles.css';
 const API = import.meta.env.VITE_API_URL ?? `${window.location.protocol}//${window.location.hostname}:5000`;
 const REQUEST_TIMEOUT_MS = 8000;
 const navigationItems = [
-  { label: 'Overview', icon: '+' },
-  { label: 'Grid topology', icon: '/' },
+  { label: 'Overview', icon: '⌂' },
+  { label: 'Grid topology', icon: '⌘' },
   { label: 'Alerts', icon: '!' },
-  { label: 'Command center', icon: '>' },
-  { label: 'Performance', icon: '~' }
+  { label: 'Command center', icon: '⚡' },
+  { label: 'Performance', icon: '↗' }
 ];
 
 function formatNumber(value, digits = 0) {
